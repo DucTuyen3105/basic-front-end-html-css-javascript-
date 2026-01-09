@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper-container">
+      <div id = "wrapper-header-laptop" class="wrapper-header laptop">
+        <div class="logo-header">
+          <img class="image-logo" alt="logo-header-bmw" src="img/BMW.png" />
+        </div>
+        <div class="group-nav">
+          <div class="item-nav">Home</div>
+          <div class="item-nav">Showroom</div>
+          <div class="item-nav gray login-user">
+            <img
+              width="20px"
+              height="20px"
+              src="img/profile-user.png"
+              alt="Icon Login"
+            />
+            <div>Sign Up</div>
+          </div>
+        </div>
+      </div>
+      <div id  = "wrapper-header-mobile" class="wrapper-header mobile">
+        <div class="logo-header">
+          <img class="image-logo" alt="logo-header-bmw" src="img/BMW.png" />
+        </div>
+        <div class="group-nav">
+          <div class="item-nav btn-header-mobile">
+            <img src="img/home.png" width="20px" height="auto" />
+          </div>
+          <div class="item-nav btn-header-mobile">
+            <img src="img/car.png" width="20px" height="auto" />
+          </div>
+          <div class="item-nav gray login-user btn-header-mobile">
+            <img
+              width="20px"
+              height="20px"
+              src="img/login-avatar.png"
+              alt="Icon Login"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="wrapper-banner">
+        <div class="box-banner">
+          <h1 class="title-banner">Find your next awesome vehicle</h1>
+          <div class="group-select-category">
+            <div class="select-category-item">
+              <div class="category-title">Type</div>
+              <select
+                name="category-card"
+                class="category-card"
+                id="category-card"
+              >
+                <!-- <option value="used-card">Used Card</option>
+                <option value="sell-card">Sell Card</option>
+                <option value="buy-card">Buy Card</option> -->
+              </select>
+            </div>
+            <div class="line-vertical"></div>
+            <div class="select-category-item">
+              <div class="category-title">Type</div>
+              <select name="category-card" class="category-card">
+                <option value="used-card">Used Card</option>
+                <option value="sell-card">Sell Card</option>
+                <option value="buy-card">Buy Card</option>
+              </select>
+            </div>
+            <div class="line-vertical"></div>
+            <div class="select-category-item">
+              <div class="btn btn-category-item">
+                <img src="img/search.png" width="15px" height="auto" />
+                <div>Search</div>
+              </div>
+            </div>
+          </div>
+          <div class="box-pointer">
+            <div class="btn btn-main">
+              <img width="25px" height="auto" src="img/points.png" />
+            </div>
+            <div>
+              <div class="main">Feature Vehicles</div>
+              <div class="sub">Watch video to learn more</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrapper-brand">
+        <div class="logo-brand">
+          <img src="img/BMW.png" width="100px" height="auto" />
+        </div>
+        <div class="logo-brand">
+          <img src="img/lexus.png" width="100px" height="auto" />
+        </div>
+        <div class="logo-brand">
+          <img src="img/mercedes-benz-logo.png" width="100px" height="auto" />
+        </div>
+        <div class="logo-brand">
+          <img src="img/porsche-logo.png" width="100px" height="auto" />
+        </div>
+      </div>
+      <div class="wrapper-trending">
+        <h1 class="text-trending">Trending near you</h1>
+        <div class = "control-input-search"><input id = "search-trending" type = "text" placeholder="Enter Search!"></div>
+         <div id = "txt-result-some" style="margin-bottom: 2rem"></div>
+         <div id = "txt-result-every" style="margin-bottom: 2rem"></div>
+        <div class="group-trending" id = "group-trending">
+          <!-- <div class="box-trending">
+            <div class="logo-trending">
+              
+              <img src="img/bmw-1.jpg" width="100%" height="auto" />
+            </div>
+            <div class="trending-main">BMW version</div>
+            <div class="trending-sub gray">25.000 Vehicle</div>
+          </div>
+          <div class="box-trending">
+            <div class="logo-trending">
+              <img src="img/bmw-2.jpg" width="100%" height="auto" />
+            </div>
+            <div class="trending-main">BMW version</div>
+            <div class="trending-sub gray">25.000 Vehicle</div>
+          </div>
+          <div class="box-trending">
+            <div class="logo-trending">
+              <img src="img/bmw-3.jpg" width="100%" height="auto" />
+            </div>
+            <div class="trending-main">BMW version</div>
+            <div class="trending-sub gray">25.000 Vehicle</div>
+          </div>
+          <div class="box-trending">
+            <div class="logo-trending">
+              <img src="img/bmw-4.jpg" width="100%" height="auto" />
+            </div>
+            <div class="trending-main">BMW version</div>
+            <div class="trending-sub gray">25.000 Vehicle</div>
+          </div> -->
+        </div>
+      </div>
+      <div class="wrapper-finding">
+        <div class="group-finding-nav">
+          <h1 class="text-finding">Find car by model</h1>
+          <div class="box-arrow">
+            <div class="item-arrow btn btn-primary">
+              <img src="img/left-arrow.png" width="20px" height="auto" />
+            </div>
+            <div class="item-arrow btn btn-primary">
+              <img src="img/right-arrow.png" width="20px" height="auto" />
+            </div>
+          </div>
+        </div>
+        <div class="group-finding" id = "group-finding">
+          <div class="box-finding" >
+            <div class="logo-finding">
+              <img src="img/bmw-car-1.png" width="100%" height="auto" />
+            </div>
+            <div class="box-content-finding">
+              <div class="finding-main">BMW version</div>
+              <div class="btn btn-secondary">25.000 Vehicle</div>
+            </div>
+          </div>
+          <div class="box-finding">
+            <div class="logo-finding">
+              <img src="img/bmw-car-1.png" width="100%" height="auto" />
+            </div>
+            <div class="box-content-finding">
+              <div class="finding-main">BMW version</div>
+              <div class="btn btn-secondary">25.000 Vehicle</div>
+            </div>
+          </div>
+          <div class="box-finding">
+            <div class="logo-finding">
+              <img src="img/bmw-car-1.png" width="100%" height="auto" />
+            </div>
+            <div class="box-content-finding">
+              <div class="finding-main">BMW version</div>
+              <div class="btn btn-secondary">25.000 Vehicle</div>
+            </div>
+          </div>
+          <div class="box-finding">
+            <div class="logo-finding">
+              <img src="img/bmw-car-1.png" width="100%" height="auto" />
+            </div>
+            <div class="box-content-finding">
+              <div class="finding-main">BMW version</div>
+              <div class="btn btn-secondary">25.000 Vehicle</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrapper-selling">
+        <div class="group-selling-word">
+          <h1 class="selling-title">Explore best selling car makes</h1>
+          <div class="selling-introduce gray">
+            Along with conventional advertising and below the line activities,
+            organization and corporate bodies have come to realize that they
+            need to invest in trade shows in order to create maximum recall for
+            their product or brand time
+          </div>
+        </div>
+        <div class="group-selling-logo">
+          <div class="box-logo">
+            <div class="logo-image">
+              <img src="img/lexus.png" width="75px" height="auto" />
+            </div>
+            <div class="logo-word">
+              <div class="logo-name">Subaru</div>
+              <div class="logo-price gray">from $40k</div>
+            </div>
+          </div>
+          <div class="box-logo">
+            <div class="logo-image">
+              <img src="img/lexus.png" width="75px" height="auto" />
+            </div>
+            <div class="logo-word">
+              <div class="logo-name">Subaru</div>
+              <div class="logo-price gray">from $40k</div>
+            </div>
+          </div>
+          <div class="box-logo">
+            <div class="logo-image">
+              <img src="img/lexus.png" width="75px" height="auto" />
+            </div>
+            <div class="logo-word">
+              <div class="logo-name">Subaru</div>
+              <div class="logo-price gray">from $40k</div>
+            </div>
+          </div>
+          <div class="box-logo">
+            <div class="logo-image">
+              <img src="img/lexus.png" width="75px" height="auto" />
+            </div>
+            <div class="logo-word">
+              <div class="logo-name">Subaru</div>
+              <div class="logo-price gray">from $40k</div>
+            </div>
+          </div>
+          <div class="box-logo">
+            <div class="logo-image">
+              <img src="img/lexus.png" width="75px" height="auto" />
+            </div>
+            <div class="logo-word">
+              <div class="logo-name">Subaru</div>
+              <div class="logo-price gray">from $40k</div>
+            </div>
+          </div>
+          <div class="box-logo">
+            <div class="logo-image">
+              <img src="img/lexus.png" width="75px" height="auto" />
+            </div>
+            <div class="logo-word">
+              <div class="logo-name">Subaru</div>
+              <div class="logo-price gray">from $40k</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrapper-review">
+        <h1 class="review-title">Recent reviews</h1>
+        <div class="group-review">
+          <div class="box-review">
+            <div class="review-image">
+              <img src="img/bmw-1.jpg" width="300px" height="auto" />
+            </div>
+            <div class="review-paragraph">
+              <div class="review-name">2021 Cadillac Escalade</div>
+              <div class="review-introduce gray">
+                The 2021 Escalade is a technological showcase and a worthy
+                claimant of the flagship American luxury vehicle title
+              </div>
+            </div>
+            <div class="review-user">
+              <div class="group-user-information">
+                <div class="user-image">
+                  <img src="img/profile-user.png" width="40px" height="auto" />
+                </div>
+                <div class="user-information">
+                  <div class="user-name">Hironaka Hiroe</div>
+                  <div class="user-role">Chief Editor</div>
+                </div>
+              </div>
+              <div class="group-user-rating">
+                <div class="rating-star">4.91</div>
+                <div class="rating-scale-100 gray">(93)</div>
+              </div>
+            </div>
+          </div>
+          <div class="box-review">
+            <div class="review-image">
+              <img src="img/bmw-1.jpg" width="300px" height="auto" />
+            </div>
+            <div class="review-paragraph">
+              <div class="review-name">2021 Cadillac Escalade</div>
+              <div class="review-introduce gray">
+                The 2021 Escalade is a technological showcase and a worthy
+                claimant of the flagship American luxury vehicle title
+              </div>
+            </div>
+            <div class="review-user">
+              <div class="group-user-information">
+                <div class="user-image">
+                  <img src="img/profile-user.png" width="40px" height="auto" />
+                </div>
+                <div class="user-information">
+                  <div class="user-name">Hironaka Hiroe</div>
+                  <div class="user-role">Chief Editor</div>
+                </div>
+              </div>
+              <div class="group-user-rating">
+                <div class="rating-star">4.91</div>
+                <div class="rating-scale-100 gray">(93)</div>
+              </div>
+            </div>
+          </div>
+          <div class="box-review">
+            <div class="review-image">
+              <img src="img/bmw-1.jpg" width="300px" height="auto" />
+            </div>
+            <div class="review-paragraph">
+              <div class="review-name">2021 Cadillac Escalade</div>
+              <div class="review-introduce gray">
+                The 2021 Escalade is a technological showcase and a worthy
+                claimant of the flagship American luxury vehicle title
+              </div>
+            </div>
+            <div class="review-user">
+              <div class="group-user-information">
+                <div class="user-image">
+                  <img src="img/profile-user.png" width="40px" height="auto" />
+                </div>
+                <div class="user-information">
+                  <div class="user-name">Hironaka Hiroe</div>
+                  <div class="user-role">Chief Editor</div>
+                </div>
+              </div>
+              <div class="group-user-rating">
+                <div class="rating-star">4.91</div>
+                <div class="rating-scale-100 gray">(93)</div>
+              </div>
+            </div>
+          </div>
+          <div class="box-review">
+            <div class="review-image">
+              <img src="img/bmw-1.jpg" width="300px" height="auto" />
+            </div>
+            <div class="review-paragraph">
+              <div class="review-name">2021 Cadillac Escalade</div>
+              <div class="review-introduce gray">
+                The 2021 Escalade is a technological showcase and a worthy
+                claimant of the flagship American luxury vehicle title
+              </div>
+            </div>
+            <div class="review-user">
+              <div class="group-user-information">
+                <div class="user-image">
+                  <img src="img/profile-user.png" width="40px" height="auto" />
+                </div>
+                <div class="user-information">
+                  <div class="user-name">Hironaka Hiroe</div>
+                  <div class="user-role">Chief Editor</div>
+                </div>
+              </div>
+              <div class="group-user-rating">
+                <div class="rating-star">4.91</div>
+                <div class="rating-scale-100 gray">(93)</div>
+              </div>
+            </div>
+          </div>
+          <div class="box-review">
+            <div class="review-image">
+              <img src="img/bmw-1.jpg" width="300px" height="auto" />
+            </div>
+            <div class="review-paragraph">
+              <div class="review-name">2021 Cadillac Escalade</div>
+              <div class="review-introduce gray">
+                The 2021 Escalade is a technological showcase and a worthy
+                claimant of the flagship American luxury vehicle title
+              </div>
+            </div>
+            <div class="review-user">
+              <div class="group-user-information">
+                <div class="user-image">
+                  <img src="img/profile-user.png" width="40px" height="auto" />
+                </div>
+                <div class="user-information">
+                  <div class="user-name">Hironaka Hiroe</div>
+                  <div class="user-role">Chief Editor</div>
+                </div>
+              </div>
+              <div class="group-user-rating">
+                <div class="rating-star">4.91</div>
+                <div class="rating-scale-100 gray">(93)</div>
+              </div>
+            </div>
+          </div>
+          <div class="box-review">
+            <div class="review-image">
+              <img src="img/bmw-1.jpg" width="300px" height="auto" />
+            </div>
+            <div class="review-paragraph">
+              <div class="review-name">2021 Cadillac Escalade</div>
+              <div class="review-introduce gray">
+                The 2021 Escalade is a technological showcase and a worthy
+                claimant of the flagship American luxury vehicle title
+              </div>
+            </div>
+            <div class="review-user">
+              <div class="group-user-information">
+                <div class="user-image">
+                  <img src="img/profile-user.png" width="40px" height="auto" />
+                </div>
+                <div class="user-information">
+                  <div class="user-name">Hironaka Hiroe</div>
+                  <div class="user-role">Chief Editor</div>
+                </div>
+              </div>
+              <div class="group-user-rating">
+                <div class="rating-star">4.91</div>
+                <div class="rating-scale-100 gray">(93)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wrapper-footer">
+      <div class="box-footer">
+        <div class="footer-main">About</div>
+        <div class="footer-sub">How to work</div>
+        <div class="footer-sub">Career</div>
+        <div class="footer-sub">About</div>
+      </div>
+      <div class="box-footer">
+        <div class="footer-main">Address</div>
+        <div class="footer-sub">Invite</div>
+        <div class="footer-sub">Gift</div>
+        <div class="footer-sub">About</div>
+      </div>
+      <div class="box-footer">
+        <div class="footer-main">Become seller</div>
+        <div class="footer-sub">Vehicle</div>
+        <div class="footer-sub">Business</div>
+        <div class="footer-sub">Center</div>
+      </div>
+      <div class="box-footer">
+        <div class="footer-main">Booking support</div>
+        <div class="footer-sub">Help</div>
+        <div class="footer-sub">Support</div>
+        <div class="footer-sub">Update</div>
+      </div>
+    </div>
+    <div class="wrapper-final">
+      <div
+        style="
+          display: flex;
+          column-gap: 1rem;
+          font-weight: 600;
+          font-size: 14px;
+        "
+      >
+        <div>Privacy Policy</div>
+        <div>Term of use</div>
+      </div>
+      <div style="display: flex; column-gap: 0.5rem; font-weight: 600">
+        <img src="img/earth.png" width="20px" height="auto" />
+        <div>English</div>
+      </div>
+    </div>
+    <script src="javascript.js"></script>
+  </body>
+</html>
